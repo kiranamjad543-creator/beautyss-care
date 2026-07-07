@@ -1,0 +1,136 @@
+:root {
+    --gold: #c6ac73;
+    --black: #000000;
+    --light-black: #111111;
+    --grey: #cccccc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Playfair Display', serif; /* Elegant font for About page */
+}
+
+body {
+    background-color: var(--black);
+    color: white;
+    line-height: 1.6;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+}
+
+/* Header */
+.about-header {
+    height: 40vh;
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('img/main.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid var(--gold);
+}
+
+.about-header h1 { font-size: 3.5rem; letter-spacing: 3px; }
+.about-header h1 span { color: var(--gold); }
+.about-header p { color: var(--gold); font-style: italic; letter-spacing: 2px; }
+
+/* Story Section */
+.about-story { padding: 80px 0; }
+.story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.story-image { position: relative; }
+.story-image img {
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid var(--gold);
+}
+
+.experience-badge {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    background: var(--gold);
+    color: black;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.experience-badge .years { font-size: 2rem; display: block; }
+
+.story-text h2 { font-size: 2.5rem; margin-bottom: 20px; }
+.story-text h2 span { color: var(--gold); }
+.story-text p { color: var(--grey); margin-bottom: 20px; text-align: justify; }
+
+.feature-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: var(--light-black);
+    padding: 20px;
+    border-left: 4px solid var(--gold);
+}
+
+.feature-box i { font-size: 30px; color: var(--gold); }
+.feature-box h4 { color: var(--gold); margin-bottom: 5px; }
+
+/* Stats Section */
+.stats-section {
+    background: var(--gold);
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 0;
+    color: black;
+    text-align: center;
+}
+
+.stat-item h3 { font-size: 2.5rem; }
+
+/* Vision Section */
+.vision-section {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.vision-card {
+    border: 1px solid var(--gold);
+    padding: 60px;
+    max-width: 800px;
+    margin: auto;
+    background: var(--light-black);
+}
+
+.vision-card h2 span { color: var(--gold); }
+.vision-card p { margin: 20px 0 30px; color: var(--grey); }
+
+.gold-outline-btn {
+    padding: 12px 30px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.gold-outline-btn:hover {
+    background: var(--gold);
+    color: black;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .story-grid { grid-template-columns: 1fr; }
+    .about-header h1 { font-size: 2.5rem; }
+    .stats-section { flex-direction: column; gap: 30px; }
+    .vision-card { padding: 30px; }
+}

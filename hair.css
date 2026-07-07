@@ -1,0 +1,142 @@
+/* GLOBAL */
+body {
+    background-color: #1a1f27;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #1a1f27 !important;
+}
+
+.navbar-brand {
+    color: #c6ac73 !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #c6ac73 !important;
+}
+
+/* DROPDOWN */
+.dropdown-menu {
+    background-color: #1a1f27;
+    border: 1px solid #c6ac73;
+}
+
+.dropdown-item {
+    color: white;
+}
+
+.dropdown-item:hover {
+    background-color: #c6ac73;
+    color: #1a1f27;
+}
+
+/* PRODUCT CARD */
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(198, 172, 115, 0.25);
+    transition: transform 0.3s ease;
+    background-color: white;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* CARD IMAGE */
+.card-img-top {
+    object-fit: contain;
+    padding: 15px;
+    background-color: white;
+}
+
+/* CARD BODY */
+.card-body {
+    background-color: #f9f6f0;
+    color: #1a1f27;
+    text-align: center;
+}
+
+/* PRODUCT TITLE */
+.card-title {
+    font-weight: 700;
+}
+
+/* PRICE */
+.price {
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #c6ac73;
+}
+
+/* BUTTON */
+.btn-primary {
+    border-radius: 30px;
+    padding: 10px 25px;
+    background-color: #c6ac73;
+    color: #1a1f27;
+    border: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #1a1f27;
+    color: #c6ac73;
+    border: 1px solid #c6ac73;
+}
+
+/* MAIN IMAGE */
+img.img-fluid {
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(198, 172, 115, 0.3);
+}
+
+/* FOOTER */
+footer {
+    background-color: #1a1f27;
+}
+
+footer h4 {
+    color: #c6ac73;
+    font-weight: 700;
+}
+
+footer p,
+footer li {
+    color: white;
+    opacity: 0.85;
+}
+
+footer li:hover {
+    color: #c6ac73;
+    cursor: pointer;
+}
+
+.bg-black {
+    background-color: black !important;
+}
+
+/* MOBILE FIX */
+@media (max-width: 576px) {
+    .price {
+        font-size: 16px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+}

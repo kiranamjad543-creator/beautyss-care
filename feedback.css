@@ -1,0 +1,146 @@
+:root {
+    --gold: #c6ac73;
+    --black: #000000;
+    --dark-grey: #111111;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--white);
+    padding-bottom: 50px;
+}
+
+.container { width: 85%; margin: auto; }
+
+/* Header */
+.feedback-header {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1200');
+    background-size: cover;
+    border-bottom: 2px solid var(--gold);
+}
+
+.feedback-header h1 { font-size: 3rem; text-transform: uppercase; }
+.feedback-header h1 span { color: var(--gold); }
+.feedback-header p { color: var(--gold); margin-top: 10px; }
+
+/* Form Section */
+.feedback-form-section { margin-top: -50px; display: flex; justify-content: center; }
+
+.form-card {
+    background: var(--dark-grey);
+    padding: 40px;
+    border: 1px solid var(--gold);
+    width: 100%;
+    max-width: 800px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.5);
+}
+
+.form-card h2 { margin-bottom: 25px; text-align: center; }
+.form-card h2 span { color: var(--gold); }
+
+.input-row { display: flex; gap: 20px; margin-bottom: 20px; }
+.input-row input { flex: 1; }
+
+input, textarea {
+    padding: 15px;
+    background: #000;
+    border: 1px solid #333;
+    color: #fff;
+    outline: none;
+    width: 100%;
+}
+
+input:focus, textarea:focus { border-color: var(--gold); }
+
+.rating-box { margin-bottom: 20px; display: flex; align-items: center; gap: 15px; }
+.stars i { color: #444; cursor: pointer; font-size: 20px; transition: 0.3s; }
+.stars i:hover, .stars i.active { color: var(--gold); }
+
+.gold-btn {
+    width: 100%;
+    padding: 15px;
+    background: var(--gold);
+    border: none;
+    color: #000;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gold-btn:hover { background: #e0c58a; }
+
+/* Reviews Display */
+.reviews-display { margin-top: 80px; text-align: center; }
+.reviews-display .title { font-size: 2.5rem; margin-bottom: 50px; }
+.reviews-display .title span { color: var(--gold); }
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.review-card {
+    background: var(--dark-grey);
+    padding: 30px;
+    border-top: 4px solid var(--gold);
+    text-align: left;
+    position: relative;
+    transition: 0.3s;
+}
+/* Star Rating Logic */
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse; /* Is se stars right-to-left fill honge */
+    justify-content: flex-end;
+}
+
+.star-rating input {
+    display: none; /* Radio buttons ko chupa diya */
+}
+
+.star-rating label {
+    font-size: 25px;
+    color: #444; /* Default Dark Color */
+    cursor: pointer;
+    transition: 0.3s;
+    margin-right: 5px;
+}
+
+/* Jab koi star check ho jaye ya uspar mouse le jayen */
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: var(--gold) !important; /* Gold Color #c6ac73 */
+}
+
+/* Optional: Click karne par thoda sa scale effect */
+.star-rating label:active {
+    transform: scale(1.2);
+}
+
+.review-card:hover { transform: translateY(-10px); }
+
+.quote-icon { color: var(--gold); font-size: 30px; margin-bottom: 15px; opacity: 0.5; }
+
+.review-text { font-style: italic; color: #ccc; margin-bottom: 20px; min-height: 80px; }
+
+.client-info h4 { color: var(--gold); margin-bottom: 5px; }
+.client-stars i { color: var(--gold); font-size: 14px; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .input-row { flex-direction: column; }
+    .feedback-header h1 { font-size: 2rem; }
+}

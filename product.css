@@ -1,0 +1,339 @@
+/* Product Grid Layout */
+.category-section {
+    padding: 60px 8%;
+    background-color: #000;
+}
+
+.category-title {
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    border-left: 5px solid #c6ac73;
+    padding-left: 15px;
+}
+
+.category-title span {
+    color: #c6ac73;
+}
+/* Container for alignment */
+.collection-header {
+    background-color: #000;
+    padding: 60px 8% 20px 8%;
+    border-bottom: 1px solid #222;
+}
+
+/* Banner Styling */
+.product-banner h1 {
+    color: #fff;
+    font-size: 2.8rem;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.product-banner h1 span {
+    color: #c6ac73; /* Gold color */
+}
+
+.product-banner p {
+    color: #888;
+    font-size: 1rem;
+    margin-bottom: 25px;
+}
+/* Updated Nail Art Banner with High-End Image */
+.nails-banner {
+    width: 100%;
+    height: 500px;
+    /* Luxury Aesthetic Nails Background */
+    background: url('https://images.unsplash.com/photo-1632345031435-8727f6897d53?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.wedding-banner {
+    width: 100%;
+    height: 600px;
+    /* High-End Bridal Makeup & Jewelry Background */
+    background: url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+/* Jewellery Page Banner */
+.jewellery-banner {
+    width: 100%;
+    height: 550px; /* Thoda zyada height di hai royal feel ke liye */
+    background: url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+/* Updated Nail Paint Banner with Luxury Product Focus */
+.nailpaint-banner {
+    width: 100%;
+    height: 500px;
+    /* Luxury Glossy Nail Polish Bottles Image */
+    background: url('https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.makeup-banner {
+    width: 100%;
+    height: 500px;
+    background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=2000&auto=format&fit=crop') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+/* Skin Page Specific Banner */
+.skin-banner {
+    width: 100%;
+    height: 500px;
+    /* Luxury Skin Care Aesthetic Image */
+    background: url('https://images.unsplash.com/photo-1612817288484-6f916006741a?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.collection-header{
+     height: 40vh;
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('img/aaaa.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid var(--gold);
+}
+/* Full Background Banner Styling */
+.hair-banner {
+    width: 100%;
+    height: 500px; /* Aap height kam ya zyada kar sakte hain */
+    background: url('https://images.unsplash.com/photo-1560869713-7d0a29430803?q=80&w=2000&auto=format&fit=crop') no-repeat center center/cover;
+    position: relative;
+}
+
+.banner-overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Black overlay taake text nazar aaye */
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.banner-content h1 {
+    font-size: 3.5rem;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.banner-content h1 span {
+    color: #c6ac73; /* Gold color */
+}
+
+.banner-content p {
+    color: #ddd;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+/* Cart Sidebar Improvements */
+.cart-sidebar {
+    background: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.cart-header {
+    background: #1a1a1a; /* Black Theme */
+    padding: 25px;
+    color: #c6ac73; /* Gold Theme */
+    border-bottom: 3px solid #c6ac73;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #f1f1f1;
+    gap: 15px;
+}
+
+.cart-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.item-details h4 {
+    margin: 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.item-details p {
+    margin: 5px 0 0;
+    color: #c6ac73;
+    font-weight: bold;
+}
+
+.cart-footer {
+    padding: 25px;
+    background: #fcfcfc;
+}
+
+.subtotal-row, .shipping-row, .total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.total-row {
+    font-weight: bold;
+    font-size: 18px;
+    color: #1a1a1a;
+}
+
+.final-price {
+    color: #c6ac73;
+    font-size: 22px;
+}
+
+.checkout-btn-final {
+    width: 100%;
+    background: #1a1a1a;
+    color: #c6ac73;
+    padding: 15px;
+    border: 2px solid #c6ac73;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.checkout-btn-final:hover {
+    background: #c6ac73;
+    color: #1a1a1a;
+}
+/* Category Nav over Background */
+.category-nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.category-nav a {
+    color: #c6ac73 !important;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    padding-bottom: 5px;
+}
+
+.category-nav a.active {
+    border-bottom: 2px solid #c6ac73;
+}
+
+.category-nav a:hover {
+    color: #fff !important;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+    .hair-banner { height: 400px; }
+    .banner-content h1 { font-size: 2.5rem; }
+    .banner-content p { font-size: 1rem; }
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Ek row mein 4 cards */
+    gap: 25px;
+}
+
+/* Individual Card Styling */
+.product-card {
+    background: #111;
+    border: 1px solid #222;
+    padding: 15px;
+    text-align: center;
+    transition: all 0.4s ease;
+   
+}
+
+.product-card:hover {
+    border-color: #c6ac73;
+    transform: translateY(-10px);
+}
+
+.img-container {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.product-card:hover .img-container img {
+    transform: scale(1.1);
+}
+
+.product-card h3 {
+    color: #fff;
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+.product-card p {
+    color: #888;
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #c6ac73;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.add-to-cart {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #c6ac73;
+    color: #c6ac73;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-to-cart:hover {
+    background: #c6ac73;
+    color: #000;
+}
+
+
+/* Responsive Grid */
+@media screen and (max-width: 1024px) {
+    .product-grid { grid-template-columns: repeat(2, 1fr); } /* Tablets: 2 cards */
+}
+
+@media screen and (max-width: 600px) {
+    .product-grid { grid-template-columns: 1fr; } /* Mobile: 1 card */
+}

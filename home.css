@@ -1,0 +1,271 @@
+/* Color Palette: Black (#000000) and Gold (#c6ac73) */
+:root {
+    --gold: #c6ac73;
+    --black: #000000;
+    --dark-grey: #1a1a1a;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--white);
+}
+/* Cart Sidebar ki styling */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -400px; /* Shuru mein ye screen se bahar hoga */
+    width: 350px;
+    height: 100%;
+    background: #fff;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+    z-index: 1001;
+    transition: 0.4s ease-in-out; /* Slide hone ki animation */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Jab JavaScript se 'active' class add hogi */
+.cart-sidebar.active {
+    right: 0; /* Ye screen ke andar aa jayega */
+}
+
+/* Header aur Items ki basic styling */
+.cart-header {
+    padding: 20px;
+    background: #222;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+}
+
+#cart-items-container {
+    flex: 1;
+    overflow-y: auto; /* Agar items zyada hon toh scroll ho jaye */
+    padding: 10px;
+}
+
+.cart-footer {
+    padding: 20px;
+    border-top: 2px solid #eee;
+}
+
+/* NAVBAR */
+.navbar {
+    background: var(--black);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    border-bottom: 1px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+.logo span { color: var(--white); }
+/* Navbar ke andar cart icon ki alignment */
+.cart-icon-nav {
+    transition: transform 0.3s ease;
+}
+
+.cart-icon-nav:hover {
+    transform: scale(1.1);
+}
+
+/* Mobile view ke liye adjustment */
+@media (max-width: 768px) {
+    .cart-link {
+        list-style: none;
+        padding: 15px 0;
+        border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    
+    #cart-count {
+        position: relative !important;
+        top: 0 !important;
+        right: -5px !important;
+    }
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li { position: relative; }
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 10px 15px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover { color: var(--gold); }
+
+/* Dropdown */
+.dropdown-menu {
+    list-style: none;
+    display: none;
+    position: absolute;
+    background: var(--black);
+    top: 100%;
+    border: 1px solid var(--gold);
+    min-width: 180px;
+}
+
+.dropdown-menu li a { display: block; border-bottom: 1px solid #222; }
+
+.dropdown:hover .dropdown-menu { display: block; }
+
+/* HERO SECTION */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=1400');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 { font-size: 4rem; color: var(--gold); margin-bottom: 10px; }
+.hero-content p { font-size: 1.2rem; margin-bottom: 30px; }
+
+.gold-btn {
+    padding: 12px 30px;
+    border: 2px solid var(--gold);
+    color: var(--gold);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: 0.4s;
+}
+
+.gold-btn:hover { background: var(--gold); color: black; }
+
+/* ABOUT SECTION */
+.about { padding: 80px 8%; }
+.about-container { display: flex; align-items: center; gap: 50px; }
+.about-text h2 span { color: var(--gold); }
+.about-text p { margin: 20px 0; line-height: 1.8; color: #ccc; }
+.about-img img { width: 100%; border: 5px solid var(--gold); }
+
+/* SERVICES */
+.services { padding: 80px 8%; background: var(--dark-grey); text-align: center; }
+.section-title { font-size: 2.5rem; margin-bottom: 50px; }
+.section-title span { color: var(--gold); }
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    padding: 40px;
+    background: var(--black);
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.service-card i { font-size: 40px; color: var(--gold); margin-bottom: 20px; }
+
+.service-card:hover { border-color: var(--gold); transform: translateY(-10px); }
+
+/* FEATURED PRODUCTS */
+.featured { padding: 80px 8%; text-align: center; }
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background: var(--dark-grey);
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    border: 1px solid transparent;
+}
+
+.product-card:hover { border-color: var(--gold); }
+
+.product-card img { width: 100%; border-radius: 5px; margin-bottom: 15px; }
+
+.card-btn {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    padding: 60px 8% 20px;
+    border-top: 2px solid var(--gold);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+}
+
+.footer-box h3 { color: var(--gold); margin-bottom: 20px; }
+.footer-box ul { list-style: none; }
+.footer-box ul li { margin-bottom: 10px; }
+.footer-box ul li a { color: #ccc; text-decoration: none; transition: 0.3s; }
+.footer-box ul li a:hover { color: var(--gold); padding-left: 5px; }
+
+.socials i { font-size: 20px; margin-right: 15px; color: var(--gold); cursor: pointer; }
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #222;
+    color: #777;
+}
+
+/* RESPONSIVE TOGGLER */
+.menu-toggle { display: none; color: var(--gold); font-size: 24px; cursor: pointer; }
+#check { display: none; }
+
+@media (max-width: 992px) {
+    .menu-toggle { display: block; }
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: -100%;
+        width: 100%;
+        height: 100vh;
+        background: var(--black);
+        flex-direction: column;
+        align-items: center;
+        transition: 0.5s;
+    }
+    #check:checked ~ .nav-links { left: 0; }
+    .nav-links li { margin: 20px 0; }
+    .about-container { flex-direction: column; }
+    .hero-content h1 { font-size: 2.5rem; }
+}

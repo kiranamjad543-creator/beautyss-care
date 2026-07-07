@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Simplon Beauty Care</title>
+    <link rel="stylesheet" href="gellery.css">
+    <link rel="stylesheet" href="home.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">SIMPLON <span>BEAUTY CARE</span></div>
+        <input type="checkbox" id="check">
+        <label for="check" class="menu-toggle"><i class="fas fa-bars"></i></label>
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li class="dropdown">
+                <a href="#">Products <i class="fas fa-caret-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="hair.html">Hair</a></li>
+                    <li><a href="skin.html">Skin</a></li>
+                    <li><a href="makeup.html">Make-Up Kits</a></li>
+                    <li><a href="nailpaint.html">Nail Paints</a></li>
+                    <li><a href="nailart.html">Nail Arts</a></li>
+                    <li><a href="jewellery.html">Jewellery</a></li>
+                    <li><a href="weedingkit.html">Wedding Kits</a></li>
+                </ul>
+            </li>
+            <li><a href="gellery.html">Gallery</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+             <li><a href="contact.html">Contact Us</a></li>
+            <li>
+                <div class="cart-icon-nav" onclick="toggleCart()" style="cursor: pointer; position: relative; padding: 0 15px; color: white;">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count" style="background: #c6ac73; color: white; border-radius: 50%; padding: 2px 6px; font-size: 12px; position: absolute; top: -10px; right: 5px;">0</span>
+                </div>
+            </li>
+        </ul>
+    </nav>
+  
+    <header class="gallery-header">
+        <h1>Our <span>Work Portfolio</span></h1>
+        <p>A glimpse into the elegance we create every day.</p>
+    </header>
+
+    <!-- <div class="filter-container">
+        <button class="filter-btn active" onclick="filterGallery('all')">All</button>
+        <button class="filter-btn" onclick="filterGallery('hair')">Hair</button>
+        <button class="filter-btn" onclick="filterGallery('makeup')">Makeup</button>
+        <button class="filter-btn" onclick="filterGallery('nails')">Nails</button>
+    </div> -->
+
+    <div class="container">
+        <div class="gallery-grid">
+            <div class="gallery-item hair">
+                <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=500" alt="Hair">
+                <div class="overlay"><span>Bridal Hair Styling</span></div>
+            </div>
+
+            <div class="gallery-item makeup">
+                <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=500" alt="Makeup">
+                <div class="overlay"><span>Glamour Makeup</span></div>
+            </div>
+
+            <div class="gallery-item nails">
+                <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=500" alt="Nails">
+                <div class="overlay"><span>Artistic Nail Paint</span></div>
+            </div>
+
+            <div class="gallery-item hair">
+                <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=500" alt="Hair">
+                <div class="overlay"><span>Hair Coloring</span></div>
+            </div>
+
+            <div class="gallery-item makeup">
+                <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=500" alt="Makeup">
+                <div class="overlay"><span>Party Look</span></div>
+            </div>
+
+            <div class="gallery-item nails">
+                <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?q=80&w=500" alt="Nails">
+                <div class="overlay"><span>Wedding Nail Art</span></div>
+            </div>
+            <div class="gallery-item weeding">
+                <img src="img/jjj.avif" alt="Nails">
+                <div class="overlay"><span>Wedding kits</span></div>
+            </div>
+            <div class="gallery-item nails">
+                <img src="img/nailpaint/4.jpg" alt="Nails">
+                <div class="overlay"><span>Wedding Nail Art</span></div>
+            </div>
+            <div class="gallery-item nails">
+                <img src="img/Gemini_Generated_Image_8e5a278e5a278e5a.png" alt="Nails">
+                <div class="overlay"><span>Wedding Nail Art</span></div>
+            </div>
+            
+            </div>
+    </div>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+        <h2><i class="fas fa-shopping-bag"></i> Your Cart</h2>
+        <span class="close-cart" onclick="toggleCart()">&times;</span>
+    </div>
+
+    <div id="cart-items-container"></div>
+
+    <div class="cart-footer">
+        <div class="subtotal-row">
+            <span>Subtotal</span>
+            <span>Rs. <span id="cart-total">0</span></span>
+        </div>
+        <div class="shipping-row">
+            <span style="color: black;">Shipping</span>
+            <span style="color: #27ae60;">FREE</span>
+        </div>
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 15px 0;">
+        <div class="total-row">
+            <span>Total Amount</span>
+            <span class="final-price">Rs. <span id="cart-final-total">0</span></span>
+        </div>
+        <button class="checkout-btn-final" onclick="processCheckout()">Confirm & Place Order</button>
+    </div>
+</div>
+
+     <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <h3>Simplon Beauty</h3>
+
+                <p>Providing the best beauty services since 2010. Your satisfaction is our priority.</p>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="home.html">Home</a></li>
+
+                    <li><a href="aboutus.html">About Us</a></li>
+
+                    <li><a href="product.html">All Categories</a></li>
+
+                    <li><a href="feedback.html">Feedback Policy</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Contact Info</h3>
+
+                <p><i class="fas fa-map-marker-alt"></i> 123 Beauty Street, Karachi</p>
+
+                <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+
+                <div class="socials">
+
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            &copy; 2024 Simplon Beauty Care | Designed for Elegance
+
+        </div>
+
+    </footer>
+ <script>
+    let cart = JSON.parse(localStorage.getItem('simplon_cart')) || [];
+    
+    window.onload = () => { updateCartUI(); };
+
+    document.addEventListener('click', function(e) {
+        if (e.target && e.target.classList.contains('add-to-cart')) {
+            const card = e.target.closest('.product-card');
+            const name = e.target.getAttribute('data-name');
+            const price = parseInt(e.target.getAttribute('data-price'));
+            const imgSrc = card.querySelector('img').src; // Image path pakadna
+
+            cart.push({ name, price, imgSrc });
+            saveAndUI();
+            document.getElementById('cart-sidebar').classList.add('active');
+        }
+    });
+
+    function saveAndUI() {
+        localStorage.setItem('simplon_cart', JSON.stringify(cart));
+        updateCartUI();
+    }
+
+    function updateCartUI() {
+        const container = document.getElementById('cart-items-container');
+        const totalDisplay = document.getElementById('cart-total');
+        const finalTotalDisplay = document.getElementById('cart-final-total');
+        const countDisplay = document.getElementById('cart-count');
+        
+        container.innerHTML = ''; 
+        let total = 0;
+        
+        if(cart.length === 0) {
+            container.innerHTML = '<div style="text-align:center; margin-top:50px; color:#888;"><i class="fas fa-shopping-basket fa-3x"></i><p>Your cart is empty</p></div>';
+        }
+
+        cart.forEach((item, index) => {
+            total += item.price;
+            container.innerHTML += `
+                <div class="cart-item">
+                    <img src="${item.imgSrc}" alt="${item.name}">
+                    <div class="item-details" style="flex:1;">
+                        <h4>${item.name}</h4>
+                        <p>Rs. ${item.price}</p>
+                    </div>
+                    <i class="fas fa-times" onclick="removeItem(${index})" style="color:#ccc; cursor:pointer; font-size:12px;"></i>
+                </div>`;
+        });
+        
+        if(totalDisplay) totalDisplay.innerText = total.toLocaleString();
+        if(finalTotalDisplay) finalTotalDisplay.innerText = total.toLocaleString();
+        if(countDisplay) countDisplay.innerText = cart.length;
+    }
+
+    function removeItem(index) {
+        cart.splice(index, 1);
+        saveAndUI();
+    }
+
+    function toggleCart() {
+        document.getElementById('cart-sidebar').classList.toggle('active');
+    }
+
+    function processCheckout() {
+        if(cart.length === 0) return alert("Cart khali hai!");
+        alert("🎉 Order Received! Thank you for shopping with Simplon Beauty Care.");
+        cart = [];
+        saveAndUI();
+        toggleCart();
+    }
+</script>
+ 
+</body>
+</html>

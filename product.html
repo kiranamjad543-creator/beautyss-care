@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="product.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">SIMPLON <span>BEAUTY CARE</span></div>
+        <input type="checkbox" id="check">
+        <label for="check" class="menu-toggle"><i class="fas fa-bars"></i></label>
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li class="dropdown">
+                <a href="product.html">Products <i class="fas fa-caret-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="hair.html">Hair</a></li>
+                    <li><a href="skin.html">Skin</a></li>
+                    <li><a href="makeup.html">Make-Up Kits</a></li>
+                    <li><a href="nailpaint.html">Nail Paints</a></li>
+                    <li><a href="nailart.html">Nail Arts</a></li>
+                    <li><a href="jewellery.html">Jewellery</a></li>
+                    <li><a href="weedingkit.html">Wedding Kits</a></li>
+                </ul>
+            </li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="gellery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="collection-header">
+        <div class="product-banner">
+            <h1>Our <span>Collections</span></h1>
+            <p>Luxury Beauty Products for Every Style</p>
+        </div>
+
+        <div class="category-nav">
+            <a href="hair.html">Hair</a>
+            <a href="skin.html">Skin</a>
+            <a href="makeup.html">Makeup</a>
+            <a href="jewellery.html">Jewellery</a>
+            <a href="nailpaint.html">Nails Art</a>
+            <a href="nailart.html">Nails Paint</a>
+            <a href="weedingkit.html">Wedding Kits</a>
+        </div>
+    </section>
+
+
+   <section class="category-section" id="hair">
+        <h2 class="category-title">Hair <span>Care</span></h2>
+        <div class="product-grid">
+            
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/hair/hair oil.png" alt="Hair Fall Control Oil">
+                </div>
+                <h3>Hair Fall Control Oil</h3>
+                <p>Rs. 1,500</p>
+                <button class="add-to-cart" data-name="Hair Fall Control Oil" data-price="1500">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/hair/mask.png" alt="Keratin Hair Mask">
+                </div>
+                <h3>Keratin Hair Mask</h3>
+                <p>Rs. 1,500</p>
+                <button class="add-to-cart" data-name="Keratin Hair Mask" data-price="1500">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/hair/conditioner.png" alt="Repair & Shine Conditioner">
+                </div>
+                <h3>Repair & Shine Conditioner</h3>
+                <p>Rs. 1,500</p>
+                <button class="add-to-cart" data-name="Repair & Shine Conditioner" data-price="1500">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/hair/serum.png" alt="Hair Serum">
+                </div>
+                <h3>Hair Serum</h3>
+                <p>Rs. 1,500</p>
+                <button class="add-to-cart" data-name="Hair Serum" data-price="1500">Add to Cart</button>
+            </div>
+            
+           
+        </div>
+    </section>
+
+    <section class="category-section" id="skin">
+        <h2 class="category-title">Skin <span>Care</span></h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/skin/spf.jpg" alt="Sunscreen SPF 50+">
+                </div>
+                <h3>Sunscreen SPF 50+</h3>
+                <p>Rs. 2,000</p>
+                <button class="add-to-cart" data-name="Sunscreen SPF 50+" data-price="2000">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/skin/mask.jpg" alt="Charcoal Face Mask">
+                </div>
+                <h3>Charcoal Face Mask</h3>
+                <p>Rs. 2,000</p>
+                <button class="add-to-cart" data-name="Charcoal Face Mask" data-price="2000">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/skin/anti.jpg" alt="Anti-Acne Gel">
+                </div>
+                <h3>Anti-Acne Gel</h3>
+                <p>Rs. 2,000</p>
+                <button class="add-to-cart" data-name="Anti-Acne Gel" data-price="2000">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/skin/night.jpg" alt="Night Repair Cream">
+                </div>
+                <h3>Night Repair Cream</h3>
+                <p>Rs. 2,000</p>
+                <button class="add-to-cart" data-name="Night Repair Cream" data-price="2000">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-section" id="makeup">
+        <h2 class="category-title">Make-Up <span>Kits</span></h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/makeup/complete.jpg" alt="Complete Makeup Starter Kit">
+                </div>
+                <h3>Complete Makeup Starter Kit</h3>
+                <p>Rs. 5,000</p>
+                <button class="add-to-cart" data-name="Complete Makeup Starter Kit" data-price="5000">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/makeup/proff.jpg" alt="Professional Makeup Kit">
+                </div>
+                <h3>Professional Makeup Kit</h3>
+                <p>Rs. 5,000</p>
+                <button class="add-to-cart" data-name="Professional Makeup Kit" data-price="5000">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/makeup/bridal.jpg" alt="Bridal Makeup Essentials">
+                </div>
+                <h3>Bridal Makeup Essentials</h3>
+                <p>Rs. 5,000</p>
+                <button class="add-to-cart" data-name="Bridal Makeup Essentials" data-price="5000">Add to Cart</button>
+            </div>
+             <div class="product-card">
+                <div class="img-container">
+                    <img src="img/makeup/lugg.jpg" alt="Luxury Makeup Collection">
+                </div>
+                <h3>Luxury Makeup Collection</h3>
+                <p>Rs. 5,000</p>
+                <button class="add-to-cart" data-name="Luxury Makeup Collection" data-price="5000">Add to Cart</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="category-section" id="nail-paints">
+        <h2 class="category-title">Nail <span>Paints</span></h2>
+        <div class="product-grid">
+            
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/nailpaint/cherry red.jpg" alt="Cherry Red Nail Paint">
+                </div>
+                <h3>Cherry Red Nail Paint</h3>
+                <p>Rs. 500</p>
+                <button class="add-to-cart" data-name="Cherry Red Nail Paint" data-price="500">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/nailpaint/matt brown.jpg" alt="Matte Brown Nail Paint">
+                </div>
+                <h3>Matte Brown Nail Paint</h3>
+                <p>Rs. 500</p>
+                <button class="add-to-cart" data-name="Matte Brown Nail Paint" data-price="500">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/nailpaint/rose gold.jpg" alt="Rose Gold Nail Paint">
+                </div>
+                <h3>Rose Gold Nail Paint</h3>
+                <p>Rs. 500</p>
+                <button class="add-to-cart" data-name="Rose Gold Nail Paint" data-price="500">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/nailpaint/transparent.jpg" alt="Transparent Top Coat">
+                </div>
+                <h3>Transparent Top Coat</h3>
+                <p>Rs. 500</p>
+                <button class="add-to-cart" data-name="Transparent Top Coat" data-price="500">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-section" id="nail-arts">
+        <h2 class="category-title">Nail <span>Arts</span></h2>
+        <div class="product-grid">
+            
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/nail art/stone.jpg" alt="3D Nail Art Stones">
+                </div>
+                <h3>3D Nail Art Stones</h3>
+                <p>Rs. 800</p>
+                <button class="add-to-cart" data-name="3D Nail Art Stones" data-price="800">Add to Cart</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/nail art/crome.jpg" alt="Chrome Nail Powder">
+                </div>
+                <h3>Chrome Nail Powder</h3>
+                <p>Rs. 800</p>
+                <button class="add-to-cart" data-name="Chrome Nail Powder" data-price="800">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/nail art/marbal.jpg" alt="Marble Nail Art Kit">
+                </div>
+                <h3>Marble Nail Art Kit</h3>
+                <p>Rs. 800</p>
+                <button class="add-to-cart" data-name="Marble Nail Art Kit" data-price="800">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/nail art/foil.jpg" alt="Foil Nail Art Sheets">
+                </div>
+                <h3>Foil Nail Art Sheets</h3>
+                <p>Rs. 800</p>
+                <button class="add-to-cart" data-name="Foil Nail Art Sheets" data-price="800">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-section" id="jewellery">
+        <h2 class="category-title">Jewellery <span>Collection</span></h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/jewellery/gold set.avif" alt="Gold Plated Necklace Set">
+                </div>
+                <h3>Gold Plated Necklace Set</h3>
+                <p>Rs. 10,000</p>
+                <button class="add-to-cart" data-name="Gold Plated Necklace Set" data-price="10000">Add to Cart</button>
+            </div>
+           
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/jewellery/diamond.avif" alt="Diamond Style Earrings">
+                </div>
+                <h3>Diamond Style Earrings</h3>
+                <p>Rs. 10,000</p>
+                <button class="add-to-cart" data-name="Diamond Style Earrings" data-price="10000">Add to Cart</button>
+            </div>
+
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/jewellery/earing.avif" alt="Classic Gold Earrings">
+                </div>
+                <h3>Classic Gold Earrings</h3>
+                <p>Rs. 10,000</p>
+                <button class="add-to-cart" data-name="Classic Gold Earrings" data-price="10000">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/jewellery/combo.avif" alt="Elegant Jewelry Combo">
+                </div>
+                <h3>Elegant Jewelry Combo</h3>
+                <p>Rs. 10,000</p>
+                <button class="add-to-cart" data-name="Elegant Jewelry Combo" data-price="10000">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-section" id="wedding">
+        <h2 class="category-title">Wedding <span>Kits</span></h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/weeding/lugg.jpg" alt="Luxury Bridal Care Kit">
+                </div>
+                <h3>Luxury Bridal Care Kit</h3>
+                <p>Rs. 15,000</p>
+                <button class="add-to-cart" data-name="Luxury Bridal Care Kit" data-price="15000">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/weeding/pre.jpg" alt="Pre-Bridal Skin & Hair Kit">
+                </div>
+                <h3>Pre-Bridal Skin & Hair Kit</h3>
+                <p>Rs. 15,000</p>
+                <button class="add-to-cart" data-name="Pre-Bridal Skin & Hair Kit" data-price="15000">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/weeding/glow.jpg" alt="Bridal Glow Essentials">
+                </div>
+                <h3>Bridal Glow Essentials</h3>
+                <p>Rs. 15,000</p>
+                <button class="add-to-cart" data-name="Bridal Glow Essentials" data-price="15000">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/weeding/groom kit.png" alt="Groom Glow Essentials">
+                </div>
+                <h3>Groom Glow Essentials</h3>
+                <p>Rs. 15,000</p>
+                <button class="add-to-cart" data-name="Groom Glow Essentials" data-price="15000">Add to Cart</button>
+            </div>
+            
+           
+        </div>
+    </section>
+
+
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>Simplon Beauty</h3>
+                <p>Providing the best beauty services since 2010. Your satisfaction is our priority.</p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">All Categories</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-box">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Beauty Street, Karachi</p>
+                <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 Simplon Beauty Care | Designed for Elegance
+        </div>
+    </footer>
+
+</body>
+
+</html>

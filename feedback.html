@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | Simplon Beauty Care</title>
+    <link rel="stylesheet" href="feedback.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+     <nav class="navbar">
+        <div class="logo">SIMPLON <span>BEAUTY CARE</span></div>
+        <input type="checkbox" id="check">
+        <label for="check" class="menu-toggle"><i class="fas fa-bars"></i></label>
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li class="dropdown">
+                <a href="#">Products <i class="fas fa-caret-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="hair.html">Hair</a></li>
+                    <li><a href="skin.html">Skin</a></li>
+                    <li><a href="makeup.html">Make-Up Kits</a></li>
+                    <li><a href="nailpaint.html">Nail Paints</a></li>
+                    <li><a href="nailart.html">Nail Arts</a></li>
+                    <li><a href="jewellery.html">Jewellery</a></li>
+                    <li><a href="weedingkit.html">Wedding Kits</a></li>
+                </ul>
+            </li>
+            <li><a href="gellery.html">Gallery</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+             <li><a href="contact.html">Contact Us</a></li>
+            <li>
+                <div class="cart-icon-nav" onclick="toggleCart()" style="cursor: pointer; position: relative; padding: 0 15px; color: white;">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count" style="background: #c6ac73; color: white; border-radius: 50%; padding: 2px 6px; font-size: 12px; position: absolute; top: -10px; right: 5px;">0</span>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <header class="feedback-header">
+        <h1>Client <span>Feedback</span></h1>
+        <p>Your opinion matters to us. Help us improve your experience.</p>
+    </header>
+
+    <div class="container">
+        <section class="feedback-form-section">
+            <div class="form-card">
+                <h2>Share Your <span>Experience</span></h2>
+                <form id="feedbackForm">
+                    <div class="input-row">
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+
+                    <div class="rating-box">
+                        <p>Your Rating:</p>
+                        <div class="star-rating">
+                            <input type="radio" id="star5" name="rating" value="5"><label for="star5"
+                                class="fas fa-star"></label>
+                            <input type="radio" id="star4" name="rating" value="4"><label for="star4"
+                                class="fas fa-star"></label>
+                            <input type="radio" id="star3" name="rating" value="3"><label for="star3"
+                                class="fas fa-star"></label>
+                            <input type="radio" id="star2" name="rating" value="2"><label for="star2"
+                                class="fas fa-star"></label>
+                            <input type="radio" id="star1" name="rating" value="1"><label for="star1"
+                                class="fas fa-star"></label>
+                        </div>
+                    </div>
+
+                    <textarea rows="5" placeholder="Write your feedback here..." required></textarea>
+                    <button type="submit" class="gold-btn">Submit Feedback</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="reviews-display">
+            <h2 class="title">What Our <span>Clients Say</span></h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="review-text">"Simplon’s Wedding Kit is amazing! The quality is unmatched since my first
+                        visit in 1990."</p>
+                    <div class="client-info">
+                        <h4>Sara Khan</h4>
+                        <div class="client-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="review-text">"Best hair care service in the city. Professional staff and premium
+                        products."</p>
+                    <div class="client-info">
+                        <h4>Ayesha Ahmed</h4>
+                        <div class="client-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="review-text">"I love their nail art collection. Very creative and long-lasting."</p>
+                    <div class="client-info">
+                        <h4>Zoya Malik</h4>
+                        <div class="client-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+      <div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+        <h2><i class="fas fa-shopping-bag"></i> Your Cart</h2>
+        <span class="close-cart" onclick="toggleCart()">&times;</span>
+    </div>
+
+    <div id="cart-items-container"></div>
+
+    <div class="cart-footer">
+        <div class="subtotal-row">
+            <span>Subtotal</span>
+            <span>Rs. <span id="cart-total">0</span></span>
+        </div>
+        <div class="shipping-row">
+            <span style="color: black;">Shipping</span>
+            <span style="color: #27ae60;">FREE</span>
+        </div>
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 15px 0;">
+        <div class="total-row">
+            <span>Total Amount</span>
+            <span class="final-price">Rs. <span id="cart-final-total">0</span></span>
+        </div>
+        <button class="checkout-btn-final" onclick="processCheckout()">Confirm & Place Order</button>
+    </div>
+</div>
+
+      <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <h3>Simplon Beauty</h3>
+
+                <p>Providing the best beauty services since 2010. Your satisfaction is our priority.</p>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="home.html">Home</a></li>
+
+                    <li><a href="aboutus.html">About Us</a></li>
+
+                    <li><a href="product.html">All Categories</a></li>
+
+                    <li><a href="feedback.html">Feedback Policy</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Contact Info</h3>
+
+                <p><i class="fas fa-map-marker-alt"></i> 123 Beauty Street, Karachi</p>
+
+                <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+
+                <div class="socials">
+
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            &copy; 2024 Simplon Beauty Care | Designed for Elegance
+
+        </div>
+
+    </footer>
+
+  <script>
+    let cart = JSON.parse(localStorage.getItem('simplon_cart')) || [];
+    
+    window.onload = () => { updateCartUI(); };
+
+    document.addEventListener('click', function(e) {
+        if (e.target && e.target.classList.contains('add-to-cart')) {
+            const card = e.target.closest('.product-card');
+            const name = e.target.getAttribute('data-name');
+            const price = parseInt(e.target.getAttribute('data-price'));
+            const imgSrc = card.querySelector('img').src; // Image path pakadna
+
+            cart.push({ name, price, imgSrc });
+            saveAndUI();
+            document.getElementById('cart-sidebar').classList.add('active');
+        }
+    });
+
+    function saveAndUI() {
+        localStorage.setItem('simplon_cart', JSON.stringify(cart));
+        updateCartUI();
+    }
+
+    function updateCartUI() {
+        const container = document.getElementById('cart-items-container');
+        const totalDisplay = document.getElementById('cart-total');
+        const finalTotalDisplay = document.getElementById('cart-final-total');
+        const countDisplay = document.getElementById('cart-count');
+        
+        container.innerHTML = ''; 
+        let total = 0;
+        
+        if(cart.length === 0) {
+            container.innerHTML = '<div style="text-align:center; margin-top:50px; color:#888;"><i class="fas fa-shopping-basket fa-3x"></i><p>Your cart is empty</p></div>';
+        }
+
+        cart.forEach((item, index) => {
+            total += item.price;
+            container.innerHTML += `
+                <div class="cart-item">
+                    <img src="${item.imgSrc}" alt="${item.name}">
+                    <div class="item-details" style="flex:1;">
+                        <h4>${item.name}</h4>
+                        <p>Rs. ${item.price}</p>
+                    </div>
+                    <i class="fas fa-times" onclick="removeItem(${index})" style="color:#ccc; cursor:pointer; font-size:12px;"></i>
+                </div>`;
+        });
+        
+        if(totalDisplay) totalDisplay.innerText = total.toLocaleString();
+        if(finalTotalDisplay) finalTotalDisplay.innerText = total.toLocaleString();
+        if(countDisplay) countDisplay.innerText = cart.length;
+    }
+
+    function removeItem(index) {
+        cart.splice(index, 1);
+        saveAndUI();
+    }
+
+    function toggleCart() {
+        document.getElementById('cart-sidebar').classList.toggle('active');
+    }
+
+    function processCheckout() {
+        if(cart.length === 0) return alert("Cart khali hai!");
+        alert("🎉 Order Received! Thank you for shopping with Simplon Beauty Care.");
+        cart = [];
+        saveAndUI();
+        toggleCart();
+    }
+</script>
+
+</body>
+
+</html>

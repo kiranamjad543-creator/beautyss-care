@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makeup Kits - Simplon Beauty</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+     <nav class="navbar">
+        <div class="logo">SIMPLON <span>BEAUTY CARE</span></div>
+        <input type="checkbox" id="check">
+        <label for="check" class="menu-toggle"><i class="fas fa-bars"></i></label>
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li class="dropdown">
+                <a href="#">Products <i class="fas fa-caret-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="hair.html">Hair</a></li>
+                    <li><a href="skin.html">Skin</a></li>
+                    <li><a href="makeup.html">Make-Up Kits</a></li>
+                    <li><a href="nailpaint.html">Nail Paints</a></li>
+                    <li><a href="nailart.html">Nail Arts</a></li>
+                    <li><a href="jewellery.html">Jewellery</a></li>
+                    <li><a href="weedingkit.html">Wedding Kits</a></li>
+                </ul>
+            </li>
+            <li><a href="gellery.html">Gallery</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+             <li><a href="contact.html">Contact Us</a></li>
+            <li>
+                <div class="cart-icon-nav" onclick="toggleCart()" style="cursor: pointer; position: relative; padding: 0 15px; color: white;">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count" style="background: #c6ac73; color: white; border-radius: 50%; padding: 2px 6px; font-size: 12px; position: absolute; top: -10px; right: 5px;">0</span>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="makeup-banner">
+        <div class="banner-overlay">
+            <div class="banner-content">
+                <h1>Make-Up <span>Kits</span></h1>
+                <p>Professional grade makeup essentials for a flawless, high-fashion finish.</p>
+                <div class="category-nav">
+                    <a href="hair.html">Hair</a>
+                    <a href="skin.html">Skin</a>
+                    <a href="makeup.html" class="active">Makeup</a>
+                    <a href="nailpaint.html">Nails Paint</a>
+                    <a href="nailart.html">Nail Art</a>
+                    <a href="jewellery.html">Jewellery</a>
+                    <a href="weedingkit.html">Wedding Kits</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-section">
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/makeup/complete.jpg" alt="Complete Makeup Starter Kit">
+                </div>
+                <h3>Complete Makeup Starter Kit</h3>
+                <p>Rs. 5,000</p>
+                <button class="add-to-cart" data-name="Complete Makeup Starter Kit" data-price="5000">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/makeup/proff.jpg" alt="Professional Makeup Kit">
+                </div>
+                <h3>Professional Makeup Kit</h3>
+                <p>Rs. 5,000</p>
+                <button class="add-to-cart" data-name="Professional Makeup Kit" data-price="5000">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/makeup/bridal.jpg" alt="Bridal Makeup Essentials">
+                </div>
+                <h3>Bridal Makeup Essentials</h3>
+                <p>Rs. 5,000</p>
+                <button class="add-to-cart" data-name="Bridal Makeup Essentials" data-price="5000">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/makeup/party.jpg" alt="Party Look Makeup Kit">
+                </div>
+                <h3>Party Look Makeup Kit</h3>
+                <p>Rs. 5,000</p>
+                <button class="add-to-cart" data-name="Party Look Makeup Kit" data-price="5000">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/makeup/trav.jpg" alt="Travel Makeup Kit">
+                </div>
+                <h3>Travel Makeup Kit</h3>
+                <p>Rs. 5,000</p>
+                <button class="add-to-cart" data-name="Travel Makeup Kit" data-price="5000">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="img/makeup/begger.jpg" alt="Beginner Beauty Kit">
+                </div>
+                <h3>Beginner Beauty Kit</h3>
+                <p>Rs. 5,000</p>
+                <button class="add-to-cart" data-name="Beginner Beauty Kit" data-price="5000">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+        <h2><i class="fas fa-shopping-bag"></i> Your Cart</h2>
+        <span class="close-cart" onclick="toggleCart()">&times;</span>
+    </div>
+
+    <div id="cart-items-container"></div>
+
+    <div class="cart-footer">
+        <div class="subtotal-row">
+            <span>Subtotal</span>
+            <span>Rs. <span id="cart-total">0</span></span>
+        </div>
+        <div class="shipping-row">
+            <span style="color: black;">Shipping</span>
+            <span style="color: #27ae60;">FREE</span>
+        </div>
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 15px 0;">
+        <div class="total-row">
+            <span>Total Amount</span>
+            <span class="final-price">Rs. <span id="cart-final-total">0</span></span>
+        </div>
+        <button class="checkout-btn-final" onclick="processCheckout()">Confirm & Place Order</button>
+    </div>
+</div>
+
+    <footer>
+        <div class="footer-bottom">
+            &copy; 2024 Simplon Beauty Care | Designed for Elegance
+        </div>
+    </footer>
+
+  <script>
+    let cart = JSON.parse(localStorage.getItem('simplon_cart')) || [];
+    
+    window.onload = () => { updateCartUI(); };
+
+    document.addEventListener('click', function(e) {
+        if (e.target && e.target.classList.contains('add-to-cart')) {
+            const card = e.target.closest('.product-card');
+            const name = e.target.getAttribute('data-name');
+            const price = parseInt(e.target.getAttribute('data-price'));
+            const imgSrc = card.querySelector('img').src; // Image path pakadna
+
+            cart.push({ name, price, imgSrc });
+            saveAndUI();
+            document.getElementById('cart-sidebar').classList.add('active');
+        }
+    });
+
+    function saveAndUI() {
+        localStorage.setItem('simplon_cart', JSON.stringify(cart));
+        updateCartUI();
+    }
+
+    function updateCartUI() {
+        const container = document.getElementById('cart-items-container');
+        const totalDisplay = document.getElementById('cart-total');
+        const finalTotalDisplay = document.getElementById('cart-final-total');
+        const countDisplay = document.getElementById('cart-count');
+        
+        container.innerHTML = ''; 
+        let total = 0;
+        
+        if(cart.length === 0) {
+            container.innerHTML = '<div style="text-align:center; margin-top:50px; color:#888;"><i class="fas fa-shopping-basket fa-3x"></i><p>Your cart is empty</p></div>';
+        }
+
+        cart.forEach((item, index) => {
+            total += item.price;
+            container.innerHTML += `
+                <div class="cart-item">
+                    <img src="${item.imgSrc}" alt="${item.name}">
+                    <div class="item-details" style="flex:1;">
+                        <h4>${item.name}</h4>
+                        <p>Rs. ${item.price}</p>
+                    </div>
+                    <i class="fas fa-times" onclick="removeItem(${index})" style="color:#ccc; cursor:pointer; font-size:12px;"></i>
+                </div>`;
+        });
+        
+        if(totalDisplay) totalDisplay.innerText = total.toLocaleString();
+        if(finalTotalDisplay) finalTotalDisplay.innerText = total.toLocaleString();
+        if(countDisplay) countDisplay.innerText = cart.length;
+    }
+
+    function removeItem(index) {
+        cart.splice(index, 1);
+        saveAndUI();
+    }
+
+    function toggleCart() {
+        document.getElementById('cart-sidebar').classList.toggle('active');
+    }
+
+    function processCheckout() {
+        if(cart.length === 0) return alert("Cart khali hai!");
+        alert("🎉 Order Received! Thank you for shopping with Simplon Beauty Care.");
+        cart = [];
+        saveAndUI();
+        toggleCart();
+    }
+</script>
+</body>
+</html>
